@@ -10,6 +10,9 @@ permissions:
     issues: read
     pull-requests: read
 
+engine: claude
+model: sonnet
+
 safe-outputs:
     create-issue:
         title-prefix: "[Article Review] "
@@ -25,7 +28,7 @@ When new or modified blog articles are pushed to the `main` branch, review them 
 
 ## Context
 
-This is a Nuxt 3 blog using `@nuxt/content`. Articles are Markdown files in `content/` organized by date: `content/YYYY/MM/DD/article-slug.md`. Each article requires YAML frontmatter validated by a Zod schema in `content.config.ts`.
+This is a Nuxt 4 blog using `@nuxt/content`. Articles are Markdown files in `content/` organized by date: `content/YYYY/MM/DD/article-slug.md`. Each article requires YAML frontmatter validated by a Zod schema in `content.config.ts`.
 
 ## Required Frontmatter Fields
 
@@ -40,6 +43,7 @@ Every blog article (files where `type: page` and `blog: post`) must have ALL of 
 - `published` (string) - Publication date in human-readable format like "2nd March 2025"
 - `readTime` (number) - Estimated reading time in minutes, typically between 3 and 20
 - `author` (string) - Should be "Aleksandar Trpkovski"
+- `updated` (string, optional) - Only on revised articles, same format as `published`; when present the article should also contain an `::article-updated` banner
 - `articleTags` (array of strings) - Exactly 3 topic tags from established tags: FrontEnd, BackEnd, Vue.js, React.js, Nuxt.js, JavaScript, TypeScript, Node.js, Python, NestJS, Nitro, CSS, Firebase, AI, AWS, LangChain, DevOps, Hobby
 
 ## What to Review

@@ -8,6 +8,9 @@ permissions:
     issues: read
     pull-requests: read
 
+engine: claude
+model: sonnet
+
 safe-outputs:
     add-comment: {}
 
@@ -21,7 +24,7 @@ When a pull request is opened or updated, review the changes for quality, consis
 
 ## Context
 
-This is a Nuxt 3 blog using `@nuxt/content`. Key technical details:
+This is a Nuxt 4 blog using `@nuxt/content`. Key technical details:
 
 - **Articles**: Markdown files at `content/YYYY/MM/DD/article-slug.md` with YAML frontmatter
 - **Schema**: Defined in `content.config.ts` using Zod - requires: title, description, image (URL), keywords (array), type, blog, published, readTime (number), author, articleTags (array)

@@ -8,6 +8,9 @@ permissions:
     issues: read
     pull-requests: read
 
+engine: claude
+model: sonnet
+
 safe-outputs:
     add-comment: {}
     add-labels:
@@ -23,7 +26,7 @@ When a new issue is opened or reopened on this repository, analyze it and provid
 
 ## Context
 
-This is a personal technical blog built with Nuxt 3 (`@nuxt/content`), deployed to Netlify. The blog has:
+This is a personal technical blog built with Nuxt 4 (`@nuxt/content`), deployed to Netlify. The blog has:
 
 - ~239 Markdown articles in `content/YYYY/MM/DD/article-slug.md`
 - 33 Vue components in `app/components/`

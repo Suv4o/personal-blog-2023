@@ -1,13 +1,16 @@
 ---
 on:
-    issue_comment:
-        types: [created]
+    slash_command:
+        name: fix
 
 permissions:
     contents: read
     actions: read
     pull-requests: read
     issues: read
+
+engine: claude
+model: sonnet
 
 safe-outputs:
     add-comment: {}
@@ -43,7 +46,7 @@ This blog repository has two GitHub Actions workflows:
 
 ### Tech Stack
 
-- Nuxt 3 (v4.3.1) with TypeScript
+- Nuxt 4 (v4.3.1) with TypeScript
 - Yarn 1.22.19 as package manager
 - Node.js 22
 - Netlify for hosting
@@ -51,17 +54,16 @@ This blog repository has two GitHub Actions workflows:
 
 ## What to Do
 
-1. **Detect the command**: Only act when the first line of the comment is `/fix`
-2. **Find failing workflows**: Check the pull request (or referenced PR in the issue) for failing CI check runs
-3. **Analyze failure logs**: Read the workflow run logs to identify the specific error
-4. **Categorize the failure**:
+1. **Find failing workflows**: Check the pull request (or referenced PR in the issue) for failing CI check runs
+2. **Analyze failure logs**: Read the workflow run logs to identify the specific error
+3. **Categorize the failure**:
     - **Build error**: TypeScript compilation, Nuxt build, or module resolution issues
     - **Dependency error**: Yarn install failures, version conflicts, missing packages
     - **Deployment error**: Netlify deploy issues, environment variable problems
     - **Audio generation error**: OpenAI API failures, script execution errors
     - **Test/lint error**: Any linting or type-checking failures
-5. **Research the codebase**: Look at relevant files to understand the error context
-6. **Propose a fix**: Either:
+4. **Research the codebase**: Look at relevant files to understand the error context
+5. **Propose a fix**: Either:
     - Post a detailed comment explaining the root cause and suggesting specific code changes
     - OR create a pull request with the actual fix if the change is straightforward and safe
 

@@ -1,19 +1,24 @@
 ---
 on:
     schedule:
-        - cron: "0 0 1 * *"
+        - cron: "0 9 1 * *"
+          timezone: "Australia/Melbourne"
+    workflow_dispatch:
 
 permissions:
     contents: read
     issues: read
     pull-requests: read
 
+engine: claude
+model: sonnet
+
 safe-outputs:
     create-issue:
         title-prefix: "[Content Freshness] "
         labels: [maintenance]
-        group: true
-        expires: 30
+        close-older-issues: true
+        expires: 30d
 
 tools:
     github:

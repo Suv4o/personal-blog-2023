@@ -1,18 +1,22 @@
 ---
 on:
-    schedule: weekly
+    schedule: weekly on monday around 9am utc+11
+    workflow_dispatch:
 
 permissions:
     contents: read
     issues: read
     pull-requests: read
 
+engine: claude
+model: sonnet
+
 safe-outputs:
     create-issue:
         title-prefix: "[Weekly Report] "
         labels: [report]
-        group: true
-        expires: 14
+        close-older-issues: true
+        expires: 14d
 
 tools:
     github:
@@ -24,7 +28,7 @@ Generate a comprehensive weekly health report for the blog, analyzing content qu
 
 ## Context
 
-This is a personal technical blog built with Nuxt 3 and `@nuxt/content`. Blog articles are Markdown files organized at `content/YYYY/MM/DD/article-slug.md`. Audio summaries for articles are stored at `audio-summary/YYYY/MM/DD/article-slug/summary.mp3`. The blog covers topics including FrontEnd, BackEnd, Vue.js, React.js, Nuxt.js, JavaScript, TypeScript, Node.js, Python, AI, DevOps, and more.
+This is a personal technical blog built with Nuxt 4 and `@nuxt/content`. Blog articles are Markdown files organized at `content/YYYY/MM/DD/article-slug.md`. Audio summaries for articles are stored at `audio-summary/YYYY/MM/DD/article-slug/summary.mp3`. The blog covers topics including FrontEnd, BackEnd, Vue.js, React.js, Nuxt.js, JavaScript, TypeScript, Node.js, Python, AI, DevOps, and more.
 
 ## What to Analyze
 
