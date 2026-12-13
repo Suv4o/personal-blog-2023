@@ -1,0 +1,52 @@
+[
+  {
+    "start": 0,
+    "end": 3.5999999046325684,
+    "text": "Let's dive into how an AI-driven software factory supports"
+  },
+  {
+    "start": 3.5999999046325684,
+    "end": 6.400000095367432,
+    "text": "ChargeLine, an EV road trip planning app."
+  },
+  {
+    "start": 6.400000095367432,
+    "end": 10,
+    "text": "Using AI agents, the app keeps vehicle and charging data"
+  },
+  {
+    "start": 10,
+    "end": 12.279999732971191,
+    "text": "up to date, resolves production issues,"
+  },
+  {
+    "start": 12.279999732971191,
+    "end": 14.640000343322754,
+    "text": "and aids in code review and merging."
+  },
+  {
+    "start": 14.640000343322754,
+    "end": 18.200000762939453,
+    "text": "A decision model assesses which changes can merge automatically"
+  },
+  {
+    "start": 18.200000762939453,
+    "end": 20.639999389648438,
+    "text": "and which need human oversight, balancing"
+  },
+  {
+    "start": 20.639999389648438,
+    "end": 23.040000915527344,
+    "text": "efficiency and reliability."
+  },
+  {
+    "start": 23.040000915527344,
+    "end": 25.399999618530273,
+    "text": "Explore the full article to learn more"
+  },
+  {
+    "start": 25.399999618530273,
+    "end": 29.920000076293945,
+    "text": "about creating a self-sufficient software factory with AI."
+  }
+]

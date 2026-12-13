@@ -46,6 +46,9 @@ _{{$document.published}} • {{$document.readTime}} min read — by **[{{$docume
 ::tag-pills{:tags="articleTags"}
 ::
 
+::audio-player{:audioSrc="https://cdn.jsdelivr.net/gh/Suv4o/personal-blog-2023/audio-summary/2026/12/13/inside-my-software-factory-the-ai-team-behind-my-app/summary.mp3" :transcriptSrc="https://cdn.jsdelivr.net/gh/Suv4o/personal-blog-2023/audio-summary/2026/12/13/inside-my-software-factory-the-ai-team-behind-my-app/summary.json"}
+::
+
 ![The AI team, drawn as robots, around the Charge Line app in front of their Software Factory](https://res.cloudinary.com/suv4o/image/upload/q_auto,f_auto,w_750,e_sharpen:100/v1797047948/blog/inside-my-software-factory-the-ai-team-behind-my-app/cover-m1-team-factory_pje76y.png)
 
 A couple of months ago, I decided to build an iOS app that makes it easy to plan road trips in an EV.
