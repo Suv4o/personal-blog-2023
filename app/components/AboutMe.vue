@@ -11,25 +11,26 @@
 
         <div class="flex justify-center mt-4">
             <p class="text-gray text-lg sm:text-xl">
-                Hi 👋🏼 I'm Aleks Trpkovski, a <strong>Software Engineer</strong> with nearly a decade of experience
-                building websites and web apps that work well and are easy to use. I've led teams, designed large-scale
-                projects, and built AI apps using modern <strong>JavaScript</strong> technologies like
-                <strong>React</strong>, <strong>Vue</strong>, <strong>Node.js</strong>, <strong>TypeScript</strong> and
-                <strong>Python.</strong>
+                Hi 👋🏼 I'm Aleks Trpkovski, a <strong>Software Engineer</strong> with nearly a decade of hands-on
+                experience. I build web apps, mobile apps and AI tools that work well and are easy to use. I've led
+                teams and designed large-scale projects across academic research, startups, digital agencies and large
+                enterprise organisations.
             </p>
         </div>
         <div class="flex justify-center mt-4">
             <p class="text-gray text-lg sm:text-xl">
-                I’m always exploring new ways to make websites faster, more intuitive, and user-friendly. With a
-                background that spans academic research, startups, and digital agencies, I bring a blend of creative
-                problem-solving and solid technical expertise to every project I tackle.
+                I know <strong>JavaScript</strong> and <strong>TypeScript</strong> best, mostly with
+                <strong>React</strong>, <strong>Vue</strong> and <strong>Node.js</strong>, and I use
+                <strong>Python</strong> too. But now that I build with AI agents, I'm not tied to one language, so I
+                pick what suits the project.
             </p>
         </div>
         <div class="flex justify-center mt-4">
             <p class="text-gray text-lg sm:text-xl">
-                I am also super excited about this new wave of generative <strong>AI</strong> and
-                <strong>LLM</strong> integrations. These technologies truly enhance our capabilities as developers,
-                enabling us to build even better and smarter applications.
+                I'm excited about how <strong>AI</strong> is changing the way we build software. We don't write much
+                code by hand anymore, and we spend more time deciding what to build, how it fits together, and whether
+                it's good enough to ship. What I care about hasn't changed: software that's fast, intuitive and easy to
+                use.
             </p>
         </div>
         <div class="flex justify-center mt-4">
